@@ -110,7 +110,7 @@ footer a{color:var(--gold2);text-decoration:none}
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/vi/"
     },
     {
       "@type": "ListItem",
@@ -363,7 +363,7 @@ render();
 <script>
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Đã sao chép!';setTimeout(function(){b.textContent='Sao chép mã nhúng';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
-<footer><p><strong>Loona Islamic Tools</strong> — một bộ công cụ miễn phí bởi <a href="https://loonaautomation.github.io/">Loona Automation</a>. Mọi thứ đều chạy 100% trong trình duyệt của bạn; vị trí và cài đặt của bạn không bao giờ rời khỏi thiết bị của bạn.</p><p style="margin-top:8px"><a href="about.html">Giới thiệu</a> &nbsp;·&nbsp; <a href="privacy.html">Chính sách quyền riêng tư</a> &nbsp;·&nbsp; <a href="terms.html">Điều khoản</a> &nbsp;·&nbsp; <a href="contact.html">Liên hệ</a></p><p style="margin-top:8px">Câu hỏi hoặc góp ý sửa đổi: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p></footer>
+<footer><p><strong>Loona Islamic Tools</strong> — một bộ công cụ miễn phí bởi <a href="https://loonaautomation.com/vi/">Loona Automation</a>. Mọi thứ đều chạy 100% trong trình duyệt của bạn; vị trí và cài đặt của bạn không bao giờ rời khỏi thiết bị của bạn.</p><p style="margin-top:8px"><a href="about.html">Giới thiệu</a> &nbsp;·&nbsp; <a href="privacy.html">Chính sách quyền riêng tư</a> &nbsp;·&nbsp; <a href="terms.html">Điều khoản</a> &nbsp;·&nbsp; <a href="contact.html">Liên hệ</a></p><p style="margin-top:8px">Câu hỏi hoặc góp ý sửa đổi: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p></footer>
 <script>/*loona-pwa*/(function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){});});}var D=null;function S(){return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;}function B(m){if(S()||document.getElementById('loona-install-btn'))return;var b=document.createElement('button');b.id='loona-install-btn';b.type='button';b.textContent=String.fromCodePoint(0x1F4F2)+' Cài đặt ứng dụng';b.setAttribute('style','position:fixed;right:16px;bottom:16px;z-index:2147483000;background:#062e2a;color:#fff;border:1px solid #c9a227;border-radius:999px;padding:11px 18px;font:600 14px/1.2 system-ui,-apple-system,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer');b.addEventListener('click',function(){if(m==='p'&&D){D.prompt();D.userChoice.then(function(){D=null;b.remove();});}else{alert('Cài đặt ứng dụng này: chạm vào nút Chia sẻ, rồi chọn "Add to Home Screen".');}});document.body.appendChild(b);}window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();D=e;B('p');});window.addEventListener('appinstalled',function(){var b=document.getElementById('loona-install-btn');if(b)b.remove();});if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!S()){window.addEventListener('load',function(){B('i');});}})();</script>
 </body>
 </html>
